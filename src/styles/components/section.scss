@@ -151,7 +151,11 @@
     .section-title {
         color: $extra-light-yellow;
         font-weight: 900;
-        font-size: 88px;
+        font-size: 56px;
+
+        @include tablet {
+            font-size: 88px;
+        }
     }
 
     .section-text {

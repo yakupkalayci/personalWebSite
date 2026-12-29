@@ -1,10 +1,13 @@
 @use '../variables/general' as *;
+@use '../mixins/responsive' as *;
 
 .timeline-list {
-    width: 75%;
-    margin-left: auto;
     margin-top: 48px;
     color: $dark-blue;
+
+    @include tablet {
+        padding-left: 24px;
+    }
 
     .timeline-list-item {
         margin-bottom: 24px;
@@ -22,7 +25,9 @@
         font-weight: 600;
         margin-bottom: 16px;
         display: inline-block;
+    }
 
+    a.title {
         &:hover {
             text-decoration: underline;
         }
@@ -32,8 +37,31 @@
         font-size: 24px;
     }
 
+    .role {
+        font-weight: 500;
+        margin-bottom: 16px;
+    }
+
+    .tech {
+        margin: -12px 0 16px;
+        font-size: 14px;
+        opacity: 0.8;
+    }
+
+    a.font-bold:hover {
+        text-decoration: underline;
+    }
+
     .desc-list {
         list-style-type: disc;
-        padding-left: 48px;
+        padding-left: 20px;
+
+        @include tablet {
+            padding-left: 32px;
+        }
+
+        .desc-list {
+            margin-bottom: 16px;
+        }
     }
 }
